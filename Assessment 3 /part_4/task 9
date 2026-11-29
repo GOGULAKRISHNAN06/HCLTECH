@@ -1,0 +1,11 @@
+Write an SQL statement to:
+Change the designation to Senior Software Engineer.
+Increase the salary by 12%.
+
+Apply both changes only to employees whose current designation is Software Engineer and whose experience is at least 5 years.
+
+UPDATE employees
+SET designation = 'Senior Software Engineer',
+    salary = salary * 1.12
+WHERE designation = 'Software Engineer'
+  AND experience_years >= 5;
