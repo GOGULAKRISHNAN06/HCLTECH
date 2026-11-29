@@ -1,0 +1,5 @@
+Write an SQL statement using GROUP BY and COUNT() to find the number of employees in each department.
+
+SELECT department, COUNT(*) AS employee_count
+FROM employees
+GROUP BY department;
