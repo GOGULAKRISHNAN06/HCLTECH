@@ -1,0 +1,5 @@
+Write an SQL statement using LEFT JOIN to display every customer and their order ID.
+
+SELECT c.customer_name, o.order_id
+FROM customers c
+LEFT JOIN orders o ON c.customer_id = o.customer_id;
