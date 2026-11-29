@@ -1,0 +1,6 @@
+Write an SQL statement using GROUP BY, COUNT() and HAVING to display departments having more than two employees.
+
+SELECT department, COUNT(*) AS employee_count
+FROM employees
+GROUP BY department
+HAVING COUNT(*) > 2;
