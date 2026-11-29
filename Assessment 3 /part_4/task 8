@@ -1,0 +1,6 @@
+Write an SQL statement to change the status to Delayed for all flights whose source city is either Chennai or Coimbatore and whose current status is Scheduled.
+
+UPDATE flights
+SET status = 'Delayed'
+WHERE source_city IN ('Chennai', 'Coimbatore')
+  AND status = 'Scheduled';
