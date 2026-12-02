@@ -1,0 +1,87 @@
+1. create and switch to a new branch
+
+git switch -c feature/search
+git branch --show-current
+git branch
+
+2.  rename and delete Git branches
+
+git branch -m featur/login feature/login
+git branch -d feature/signup
+git push origin --delete feature/signup
+
+3. merge a feature branch using fast-forward
+
+git switch main
+git merge --ff-only feature/search
+git log --oneline --graph --all
+
+4. merge two branches with a separate merge commit
+
+git switch main
+git merge --no-ff -m "Merge feature/reports into main" feature/reports
+git log --oneline --graph --all
+
+5. resolve a merge conflict in Git
+
+git merge feature/footer
+git diff --name-only --diff-filter=U
+<title>TechSoft Student Portal</title>
+git add index.html
+git commit
+
+6. cancel a merge when conflicts occur
+
+git diff --name-only --diff-filter=U
+git merge --abort
+git status
+
+7.  rebase a feature branch onto the latest main branch
+
+git switch feature/profile
+git rebase main
+git log --oneline --graph --all
+
+git merge --ff-only feature/profile
+
+
+8. resolve a conflict during Git rebase
+
+#define DISCOUNT_RATE 15
+git add pricing.c
+git add pricing.c
+
+git rebase --abort
+
+9. Should you use merge or rebase on a shared branch
+ans:Use merge instead of rebase
+
+git fetch origin
+git merge origin/main
+git push origin feature/api
+
+10. create, merge, and delete a feature branch during a release
+
+git switch -c feature/invoice
+
+git add invoice.c
+git commit -m "Add invoice generation"
+
+git fetch origin
+
+git merge origin/main
+
+git add invoice.c
+git commit
+
+git push -u origin feature/invoice
+
+git switch main
+git merge --no-ff feature/invoice
+
+git push origin main
+
+git branch -d feature/invoice
+
+git push origin --delete feature/invoice
+
