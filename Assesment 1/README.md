@@ -1,3 +1,2 @@
-# HCLTECH
-Assessment – Core Java Checkpoint
+Assessment 1 – Core Java 
 OOPS Design
